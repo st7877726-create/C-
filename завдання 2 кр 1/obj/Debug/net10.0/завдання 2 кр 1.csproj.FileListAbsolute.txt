@@ -1,0 +1,14 @@
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\bin\Debug\net10.0\завдання 2 кр 1.exe
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\bin\Debug\net10.0\завдання 2 кр 1.deps.json
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\bin\Debug\net10.0\завдання 2 кр 1.runtimeconfig.json
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\bin\Debug\net10.0\завдання 2 кр 1.dll
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\bin\Debug\net10.0\завдання 2 кр 1.pdb
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.AssemblyInfoInputs.cache
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.AssemblyInfo.cs
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.csproj.CoreCompileInputs.cache
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.dll
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\refint\завдання 2 кр 1.dll
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.pdb
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\завдання 2 кр 1.genruntimeconfig.cache
+C:\Users\Марина\source\repos\завдання 2 кр 1\завдання 2 кр 1\obj\Debug\net10.0\ref\завдання 2 кр 1.dll
